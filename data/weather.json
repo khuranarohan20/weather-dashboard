@@ -1,0 +1,343 @@
+[
+  {
+    "id": "mumbai-in",
+    "city": "Mumbai",
+    "country": "IN",
+    "timezone": "Asia/Kolkata",
+    "current": {
+      "tempC": 31,
+      "humidity": 74,
+      "condition": "Cloudy",
+      "windKph": 12
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 28 },
+      { "hour": 3, "tempC": 27 },
+      { "hour": 6, "tempC": 28 },
+      { "hour": 9, "tempC": 30 },
+      { "hour": 12, "tempC": 32 },
+      { "hour": 15, "tempC": 33 },
+      { "hour": 18, "tempC": 30 },
+      { "hour": 21, "tempC": 29 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 27, "maxC": 32, "condition": "Rain" },
+      { "day": "Tue", "minC": 26, "maxC": 31, "condition": "Cloudy" },
+      { "day": "Wed", "minC": 27, "maxC": 33, "condition": "Sunny" },
+      { "day": "Thu", "minC": 28, "maxC": 34, "condition": "Cloudy" },
+      { "day": "Fri", "minC": 27, "maxC": 32, "condition": "Rain" },
+      { "day": "Sat", "minC": 26, "maxC": 31, "condition": "Thunderstorm" },
+      { "day": "Sun", "minC": 27, "maxC": 32, "condition": "Sunny" }
+    ]
+  },
+  {
+    "id": "delhi-in",
+    "city": "Delhi",
+    "country": "IN",
+    "timezone": "Asia/Kolkata",
+    "current": {
+      "tempC": 34,
+      "humidity": 48,
+      "condition": "Sunny",
+      "windKph": 9
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 29 },
+      { "hour": 3, "tempC": 28 },
+      { "hour": 6, "tempC": 29 },
+      { "hour": 9, "tempC": 33 },
+      { "hour": 12, "tempC": 36 },
+      { "hour": 15, "tempC": 37 },
+      { "hour": 18, "tempC": 34 },
+      { "hour": 21, "tempC": 31 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 28, "maxC": 37, "condition": "Sunny" },
+      { "day": "Tue", "minC": 27, "maxC": 36, "condition": "Sunny" },
+      { "day": "Wed", "minC": 28, "maxC": 38, "condition": "Hot" },
+      { "day": "Thu", "minC": 29, "maxC": 39, "condition": "Sunny" },
+      { "day": "Fri", "minC": 28, "maxC": 37, "condition": "Sunny" },
+      { "day": "Sat", "minC": 27, "maxC": 36, "condition": "Cloudy" },
+      { "day": "Sun", "minC": 28, "maxC": 37, "condition": "Sunny" }
+    ]
+  },
+  {
+    "id": "newyork-us",
+    "city": "New York",
+    "country": "US",
+    "timezone": "America/New_York",
+    "current": {
+      "tempC": 22,
+      "humidity": 61,
+      "condition": "Rain",
+      "windKph": 15
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 21 },
+      { "hour": 3, "tempC": 20 },
+      { "hour": 6, "tempC": 20 },
+      { "hour": 9, "tempC": 22 },
+      { "hour": 12, "tempC": 24 },
+      { "hour": 15, "tempC": 25 },
+      { "hour": 18, "tempC": 23 },
+      { "hour": 21, "tempC": 22 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 19, "maxC": 26, "condition": "Rain" },
+      { "day": "Tue", "minC": 18, "maxC": 25, "condition": "Cloudy" },
+      { "day": "Wed", "minC": 20, "maxC": 27, "condition": "Sunny" },
+      { "day": "Thu", "minC": 21, "maxC": 28, "condition": "Sunny" },
+      { "day": "Fri", "minC": 20, "maxC": 27, "condition": "Thunderstorm" },
+      { "day": "Sat", "minC": 19, "maxC": 25, "condition": "Rain" },
+      { "day": "Sun", "minC": 18, "maxC": 24, "condition": "Cloudy" }
+    ]
+  },
+  {
+    "id": "london-uk",
+    "city": "London",
+    "country": "UK",
+    "timezone": "Europe/London",
+    "current": {
+      "tempC": 18,
+      "humidity": 72,
+      "condition": "Cloudy",
+      "windKph": 20
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 16 },
+      { "hour": 3, "tempC": 15 },
+      { "hour": 6, "tempC": 15 },
+      { "hour": 9, "tempC": 17 },
+      { "hour": 12, "tempC": 19 },
+      { "hour": 15, "tempC": 20 },
+      { "hour": 18, "tempC": 18 },
+      { "hour": 21, "tempC": 17 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 14, "maxC": 20, "condition": "Cloudy" },
+      { "day": "Tue", "minC": 13, "maxC": 19, "condition": "Rain" },
+      { "day": "Wed", "minC": 14, "maxC": 21, "condition": "Sunny" },
+      { "day": "Thu", "minC": 15, "maxC": 22, "condition": "Cloudy" },
+      { "day": "Fri", "minC": 14, "maxC": 20, "condition": "Rain" },
+      { "day": "Sat", "minC": 13, "maxC": 19, "condition": "Cloudy" },
+      { "day": "Sun", "minC": 14, "maxC": 21, "condition": "Sunny" }
+    ]
+  },
+  {
+    "id": "tokyo-jp",
+    "city": "Tokyo",
+    "country": "JP",
+    "timezone": "Asia/Tokyo",
+    "current": {
+      "tempC": 27,
+      "humidity": 65,
+      "condition": "Sunny",
+      "windKph": 14
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 25 },
+      { "hour": 3, "tempC": 24 },
+      { "hour": 6, "tempC": 24 },
+      { "hour": 9, "tempC": 26 },
+      { "hour": 12, "tempC": 28 },
+      { "hour": 15, "tempC": 29 },
+      { "hour": 18, "tempC": 27 },
+      { "hour": 21, "tempC": 26 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 23, "maxC": 30, "condition": "Sunny" },
+      { "day": "Tue", "minC": 22, "maxC": 29, "condition": "Cloudy" },
+      { "day": "Wed", "minC": 24, "maxC": 31, "condition": "Sunny" },
+      { "day": "Thu", "minC": 25, "maxC": 32, "condition": "Sunny" },
+      { "day": "Fri", "minC": 23, "maxC": 30, "condition": "Rain" },
+      { "day": "Sat", "minC": 22, "maxC": 29, "condition": "Cloudy" },
+      { "day": "Sun", "minC": 24, "maxC": 31, "condition": "Sunny" }
+    ]
+  },
+  {
+    "id": "sydney-au",
+    "city": "Sydney",
+    "country": "AU",
+    "timezone": "Australia/Sydney",
+    "current": {
+      "tempC": 20,
+      "humidity": 68,
+      "condition": "Rain",
+      "windKph": 22
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 18 },
+      { "hour": 3, "tempC": 17 },
+      { "hour": 6, "tempC": 17 },
+      { "hour": 9, "tempC": 19 },
+      { "hour": 12, "tempC": 21 },
+      { "hour": 15, "tempC": 22 },
+      { "hour": 18, "tempC": 20 },
+      { "hour": 21, "tempC": 19 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 16, "maxC": 22, "condition": "Rain" },
+      { "day": "Tue", "minC": 15, "maxC": 21, "condition": "Cloudy" },
+      { "day": "Wed", "minC": 17, "maxC": 23, "condition": "Sunny" },
+      { "day": "Thu", "minC": 18, "maxC": 24, "condition": "Rain" },
+      { "day": "Fri", "minC": 16, "maxC": 22, "condition": "Cloudy" },
+      { "day": "Sat", "minC": 15, "maxC": 21, "condition": "Sunny" },
+      { "day": "Sun", "minC": 17, "maxC": 23, "condition": "Cloudy" }
+    ]
+  },
+  {
+    "id": "cairo-eg",
+    "city": "Cairo",
+    "country": "EG",
+    "timezone": "Africa/Cairo",
+    "current": {
+      "tempC": 36,
+      "humidity": 25,
+      "condition": "Sunny",
+      "windKph": 18
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 30 },
+      { "hour": 3, "tempC": 29 },
+      { "hour": 6, "tempC": 30 },
+      { "hour": 9, "tempC": 34 },
+      { "hour": 12, "tempC": 37 },
+      { "hour": 15, "tempC": 38 },
+      { "hour": 18, "tempC": 35 },
+      { "hour": 21, "tempC": 32 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 29, "maxC": 38, "condition": "Sunny" },
+      { "day": "Tue", "minC": 28, "maxC": 37, "condition": "Sunny" },
+      { "day": "Wed", "minC": 29, "maxC": 39, "condition": "Hot" },
+      { "day": "Thu", "minC": 30, "maxC": 40, "condition": "Sunny" },
+      { "day": "Fri", "minC": 29, "maxC": 38, "condition": "Sunny" },
+      { "day": "Sat", "minC": 28, "maxC": 37, "condition": "Sunny" },
+      { "day": "Sun", "minC": 29, "maxC": 39, "condition": "Sunny" }
+    ]
+  },
+  {
+    "id": "paris-fr",
+    "city": "Paris",
+    "country": "FR",
+    "timezone": "Europe/Paris",
+    "current": {
+      "tempC": 19,
+      "humidity": 70,
+      "condition": "Cloudy",
+      "windKph": 16
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 17 },
+      { "hour": 3, "tempC": 16 },
+      { "hour": 6, "tempC": 16 },
+      { "hour": 9, "tempC": 18 },
+      { "hour": 12, "tempC": 20 },
+      { "hour": 15, "tempC": 21 },
+      { "hour": 18, "tempC": 19 },
+      { "hour": 21, "tempC": 18 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 15, "maxC": 21, "condition": "Cloudy" },
+      { "day": "Tue", "minC": 14, "maxC": 20, "condition": "Rain" },
+      { "day": "Wed", "minC": 15, "maxC": 22, "condition": "Sunny" },
+      { "day": "Thu", "minC": 16, "maxC": 23, "condition": "Cloudy" },
+      { "day": "Fri", "minC": 15, "maxC": 21, "condition": "Rain" },
+      { "day": "Sat", "minC": 14, "maxC": 20, "condition": "Cloudy" },
+      { "day": "Sun", "minC": 15, "maxC": 22, "condition": "Sunny" }
+    ]
+  },
+  {
+    "id": "berlin-de",
+    "city": "Berlin",
+    "country": "DE",
+    "timezone": "Europe/Berlin",
+    "current": {
+      "tempC": 17,
+      "humidity": 75,
+      "condition": "Rain",
+      "windKph": 14
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 15 },
+      { "hour": 3, "tempC": 14 },
+      { "hour": 6, "tempC": 14 },
+      { "hour": 9, "tempC": 16 },
+      { "hour": 12, "tempC": 18 },
+      { "hour": 15, "tempC": 19 },
+      { "hour": 18, "tempC": 17 },
+      { "hour": 21, "tempC": 16 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 13, "maxC": 19, "condition": "Rain" },
+      { "day": "Tue", "minC": 12, "maxC": 18, "condition": "Cloudy" },
+      { "day": "Wed", "minC": 13, "maxC": 20, "condition": "Sunny" },
+      { "day": "Thu", "minC": 14, "maxC": 21, "condition": "Cloudy" },
+      { "day": "Fri", "minC": 13, "maxC": 19, "condition": "Rain" },
+      { "day": "Sat", "minC": 12, "maxC": 18, "condition": "Cloudy" },
+      { "day": "Sun", "minC": 13, "maxC": 20, "condition": "Sunny" }
+    ]
+  },
+  {
+    "id": "dubai-ae",
+    "city": "Dubai",
+    "country": "AE",
+    "timezone": "Asia/Dubai",
+    "current": {
+      "tempC": 39,
+      "humidity": 20,
+      "condition": "Hot",
+      "windKph": 11
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 34 },
+      { "hour": 3, "tempC": 33 },
+      { "hour": 6, "tempC": 34 },
+      { "hour": 9, "tempC": 38 },
+      { "hour": 12, "tempC": 41 },
+      { "hour": 15, "tempC": 42 },
+      { "hour": 18, "tempC": 39 },
+      { "hour": 21, "tempC": 36 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 33, "maxC": 42, "condition": "Hot" },
+      { "day": "Tue", "minC": 32, "maxC": 41, "condition": "Sunny" },
+      { "day": "Wed", "minC": 34, "maxC": 43, "condition": "Hot" },
+      { "day": "Thu", "minC": 35, "maxC": 44, "condition": "Sunny" },
+      { "day": "Fri", "minC": 33, "maxC": 42, "condition": "Hot" },
+      { "day": "Sat", "minC": 32, "maxC": 41, "condition": "Sunny" },
+      { "day": "Sun", "minC": 34, "maxC": 43, "condition": "Hot" }
+    ]
+  },
+  {
+    "id": "toronto-ca",
+    "city": "Toronto",
+    "country": "CA",
+    "timezone": "America/Toronto",
+    "current": {
+      "tempC": 21,
+      "humidity": 63,
+      "condition": "Sunny",
+      "windKph": 10
+    },
+    "hourly": [
+      { "hour": 0, "tempC": 19 },
+      { "hour": 3, "tempC": 18 },
+      { "hour": 6, "tempC": 18 },
+      { "hour": 9, "tempC": 20 },
+      { "hour": 12, "tempC": 22 },
+      { "hour": 15, "tempC": 23 },
+      { "hour": 18, "tempC": 21 },
+      { "hour": 21, "tempC": 20 }
+    ],
+    "daily": [
+      { "day": "Mon", "minC": 17, "maxC": 23, "condition": "Sunny" },
+      { "day": "Tue", "minC": 16, "maxC": 22, "condition": "Cloudy" },
+      { "day": "Wed", "minC": 18, "maxC": 24, "condition": "Sunny" },
+      { "day": "Thu", "minC": 19, "maxC": 25, "condition": "Rain" },
+      { "day": "Fri", "minC": 17, "maxC": 23, "condition": "Cloudy" },
+      { "day": "Sat", "minC": 16, "maxC": 22, "condition": "Sunny" },
+      { "day": "Sun", "minC": 18, "maxC": 24, "condition": "Cloudy" }
+    ]
+  }
+]
